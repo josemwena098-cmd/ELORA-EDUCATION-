@@ -1,0 +1,6 @@
+{"rules":{
+ "admins":{"$uid":{".read":"auth.uid === $uid",".write":false}},
+ "papers":{".indexOn":["published"],
+  ".read":"(query.orderByChild === 'published' && query.equalTo === true) || root.child('admins').child(auth.uid).val() === true",
+  ".write":"root.child('admins').child(auth.uid).val() === true"}
+}}
