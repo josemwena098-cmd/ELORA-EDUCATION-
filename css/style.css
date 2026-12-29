@@ -1,1 +1,10 @@
-
+body{margin:0;background:#F5F1E8;color:#102A43;font:16px/1.5 system-ui,sans-serif}
+header{background:#102A43;color:#fff;padding:20px;border-bottom:4px solid #F1B94C}
+h1,h2{font-family:Georgia,serif;margin:0 0 8px}
+main{max-width:760px;margin:auto;padding:16px}
+input,select,textarea,button{font:inherit;box-sizing:border-box;width:100%;padding:12px;margin:4px 0;border:1px solid #c9c2b3;border-radius:8px}
+button{background:#168B78;color:#fff;border:0;font-weight:600}
+.card{background:#fff;border-radius:10px;padding:16px;margin:10px 0}
+a{color:#0F6B5C;font-weight:600}
+iframe{width:100%;height:70vh;border:0;background:#fff}
+#chat p{white-space:pre-wrap;background:#fff;padding:10px;border-radius:8px}
